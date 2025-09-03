@@ -1,0 +1,22 @@
+body{
+     
+    display:grid;
+    place-items: center;
+    margin: 50;
+    padding: 50;
+}
+
+.container {
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 3px;
+   
+}
+
+
+
+.item1{
+    height: 150px;
+    width: 150px;
+    background-color: aqua;  
+}
